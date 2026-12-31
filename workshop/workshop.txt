@@ -1,0 +1,75 @@
+version=1
+id=
+title=LX Revive Friend Split-Screen + Gamepad [B42]
+description=[h1]LX Revive Friend Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op support for Revive Friend in Project Zomboid Build 42 (B42), with a controller each.
+description=Revive Friend only works while connected to a server. Here its rules also run in a local game, so either of you can go down and either of you can save the other.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]One button to revive[/b] - Next to your friend, A uses the best treatment you can afford. X lists all three, with what each one needs written in the option.
+description=[*][b]A panel for each player[/b] - Time left, who is treating you and whether you can crawl, always inside your own half of the screen.
+description=[*][b]Crawl with the left stick[/b] - Movement keys work too for a keyboard player.
+description=[*][b]No accidental goodbye[/b] - Giving up asks first and is confirmed with Y.
+description=[*][b]You come back as you were[/b] - Clothes, wounds, infection, skills, the weapon you dropped and the data other mods keep on the character.
+description=[*][b]The clock respects you[/b] - It stops while the game is paused.
+description=[*][b]Light[/b] - Nothing runs while nobody is down.
+description=[*][b]Nothing of Revive Friend's code is redistributed[/b] - Its files are read from your installed copy, patched in memory and run from there.
+description=[/list]
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332]Revive Friend[/url]
+description=[b]Load it AFTER[/b] Revive Friend.
+description=[b]Install:[/b] Subscribe, then enable both under Mods in the main menu.
+description=[b]Settings:[/b] the Revive Friend page of the sandbox options. Online it behaves like the original.
+description=[b]First release:[/b] if something looks wrong in your game, please report it on GitHub.
+description=[b]License:[/b] CC0 1.0 - public domain.
+description=[b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Revive Friend en pantalla dividida (splitscreen, pantalla partida, coop local de sillón) para Project Zomboid Build 42 (B42), con un mando cada uno.
+description=Revive Friend solo funciona conectado a un servidor. Acá sus reglas corren también en una partida local: cualquiera de los dos puede caer y cualquiera puede salvar al otro.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Un botón para revivir[/b] - Al lado de tu amigo, A usa el mejor tratamiento que puedas. X muestra los tres, con lo que pide cada uno escrito en la opción.
+description=[*][b]Un cartel por jugador[/b] - Cuánto tiempo queda, quién te está curando y si podés gatear, siempre en tu mitad de la pantalla.
+description=[*][b]Gatear con el stick izquierdo[/b] - Con teclado, con las teclas de moverse.
+description=[*][b]Rendirse no pasa por accidente[/b] - Pregunta antes y se confirma con Y.
+description=[*][b]Volvés como estabas[/b] - Ropa, heridas, infección, habilidades, el arma que soltaste y los datos que otros mods guardan en el personaje.
+description=[*][b]El reloj se detiene en pausa[/b] - Y acompaña la velocidad del juego.
+description=[*][b]Liviano[/b] - Sin nadie caído no trabaja.
+description=[*][b]No se redistribuye el código de Revive Friend[/b] - Sus archivos se leen de tu copia instalada, se parchean en memoria y se ejecutan desde ahí.
+description=[/list]
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332]Revive Friend[/url]
+description=[b]Cargá este DESPUÉS de[/b] Revive Friend.
+description=[b]Instalación:[/b] Suscribite y activá los dos en Mods, en el menú principal.
+description=[b]Opciones:[/b] la página Revive Friend de las opciones de la partida. Conectado a un servidor se comporta como el original.
+description=[b]Primera versión:[/b] si algo anda mal en tu partida, avisá en GitHub.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público.
+description=[b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Поддержка разделённого экрана (splitscreen, локальный кооп) и геймпадов для Revive Friend в Project Zomboid Build 42 (B42).
+description=Revive Friend работает только на сервере. Здесь его правила действуют и в локальной игре: упасть и спасти может любой из игроков.
+description=
+description=[h2]Что делает[/h2]
+description=[list]
+description=[*][b]Одна кнопка[/b] - Рядом с другом A применяет лучшее доступное лечение, X показывает все три.
+description=[*][b]Своя панель у каждого[/b] - Всегда на своей половине экрана.
+description=[*][b]Ползти левым стиком[/b] - С клавиатуры - клавишами движения.
+description=[*][b]Сдаться случайно нельзя[/b] - Нужно подтвердить кнопкой Y.
+description=[*][b]Вы возвращаетесь прежним[/b] - Одежда, раны, инфекция, навыки, оружие и данные других модов.
+description=[/list]
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332]Revive Friend[/url]
+description=[b]Загружать ПОСЛЕ[/b] Revive Friend.
+description=[b]Установка:[/b] Подпишитесь и включите оба мода.
+description=[b]Настройки:[/b] страница Revive Friend в настройках песочницы.
+description=[b]Первая версия:[/b] об ошибках пишите на GitHub.
+description=[b]Лицензия:[/b] CC0 1.0.
+description=[b]Подробности:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public
