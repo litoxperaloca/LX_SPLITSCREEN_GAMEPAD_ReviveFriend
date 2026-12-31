@@ -2,7 +2,7 @@
 
 ![LX Revive Friend Split-Screen + Gamepad](42/poster.png)
 
-`Project Zomboid B42.23+` · `v0.1.0` · `CC0`
+`Project Zomboid B42.23+` · `v0.1.1` · `CC0`
 
 [English](#english) · [Español](#español)
 
