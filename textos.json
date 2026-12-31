@@ -1,0 +1,77 @@
+{
+  "UI_LXRF_down": {
+    "EN": "%1 is down: %2 s",
+    "ES": "%1 cayó: %2 s",
+    "RU": "%1 при смерти: %2 с"
+  },
+  "UI_LXRF_go": {
+    "EN": "Get to the body. %1 tiles away.",
+    "ES": "Ve hasta el cuerpo. Está a %1 casillas.",
+    "RU": "Подойдите к телу. До него %1 кл.",
+    "AR": "Andá hasta el cuerpo. Está a %1 casillas."
+  },
+  "UI_LXRF_revive": {
+    "EN": "Revive %1",
+    "ES": "Revivir a %1",
+    "RU": "Спасти: %1"
+  },
+  "UI_LXRF_press": {
+    "EN": "%1: revive. %2: choose the treatment.",
+    "ES": "%1: revivir. %2: elegir el tratamiento.",
+    "RU": "%1: спасти. %2: выбрать лечение."
+  },
+  "UI_LXRF_click": {
+    "EN": "Right-click the body to revive.",
+    "ES": "Clic derecho en el cuerpo para revivir.",
+    "RU": "Щёлкните тело правой кнопкой, чтобы спасти."
+  },
+  "UI_LXRF_treating": {
+    "EN": "Treating: %1 s. Don't move.",
+    "ES": "Curando: %1 s. No te muevas.",
+    "RU": "Лечение: %1 с. Не двигайтесь."
+  },
+  "UI_LXRF_need": {
+    "EN": "You need %1",
+    "ES": "Necesitas %1",
+    "RU": "Нужно: %1",
+    "AR": "Necesitás %1"
+  },
+  "UI_LXRF_have": {
+    "EN": "%1 of %2 %3",
+    "ES": "%1 de %2 %3",
+    "RU": "%1 из %2 %3"
+  },
+  "UI_LXRF_health": {
+    "EN": "health up to %1",
+    "ES": "vida hasta %1",
+    "RU": "здоровье до %1"
+  },
+  "UI_LXRF_nobody_standing": {
+    "EN": "Nobody is left standing to save you.",
+    "ES": "No queda nadie en pie para salvarte.",
+    "RU": "Спасти вас больше некому."
+  },
+  "UI_LXRF_crawl_pad": {
+    "EN": "You can crawl with the left stick: %1 s",
+    "ES": "Puedes gatear con el stick izquierdo: %1 s",
+    "RU": "Можно ползти левым стиком: %1 с",
+    "AR": "Podés gatear con el stick izquierdo: %1 s"
+  },
+  "UI_LXRF_crawl_keys": {
+    "EN": "You can crawl with the movement keys: %1 s",
+    "ES": "Puedes gatear con las teclas de movimiento: %1 s",
+    "RU": "Можно ползти клавишами движения: %1 с",
+    "AR": "Podés gatear con las teclas de moverte: %1 s"
+  },
+  "UI_LXRF_needs_pad": {
+    "EN": "Reconnect your controller to come back.",
+    "ES": "Conecta tu mando para volver.",
+    "RU": "Подключите геймпад, чтобы вернуться.",
+    "AR": "Conectá tu mando para volver."
+  },
+  "UI_LXRF_give_up": {
+    "EN": "End the rescue?\\nYour friend can't save you after this.",
+    "ES": "¿Terminar el rescate?\\nDespués de esto ya no te pueden salvar.",
+    "RU": "Прекратить спасение?\\nПосле этого вас уже не спасут."
+  }
+}

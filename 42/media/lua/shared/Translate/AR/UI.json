@@ -1,0 +1,16 @@
+{
+    "UI_LXRF_down": "%1 cayó: %2 s",
+    "UI_LXRF_go": "Andá hasta el cuerpo. Está a %1 casillas.",
+    "UI_LXRF_revive": "Revivir a %1",
+    "UI_LXRF_press": "%1: revivir. %2: elegir el tratamiento.",
+    "UI_LXRF_click": "Clic derecho en el cuerpo para revivir.",
+    "UI_LXRF_treating": "Curando: %1 s. No te muevas.",
+    "UI_LXRF_need": "Necesitás %1",
+    "UI_LXRF_have": "%1 de %2 %3",
+    "UI_LXRF_health": "vida hasta %1",
+    "UI_LXRF_nobody_standing": "No queda nadie en pie para salvarte.",
+    "UI_LXRF_crawl_pad": "Podés gatear con el stick izquierdo: %1 s",
+    "UI_LXRF_crawl_keys": "Podés gatear con las teclas de moverte: %1 s",
+    "UI_LXRF_needs_pad": "Conectá tu mando para volver.",
+    "UI_LXRF_give_up": "¿Terminar el rescate?\\nDespués de esto ya no te pueden salvar."
+}

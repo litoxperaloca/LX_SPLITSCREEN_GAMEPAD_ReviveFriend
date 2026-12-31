@@ -1,0 +1,16 @@
+{
+    "UI_LXRF_down": "%1 is down: %2 s",
+    "UI_LXRF_go": "Get to the body. %1 tiles away.",
+    "UI_LXRF_revive": "Revive %1",
+    "UI_LXRF_press": "%1: revive. %2: choose the treatment.",
+    "UI_LXRF_click": "Right-click the body to revive.",
+    "UI_LXRF_treating": "Treating: %1 s. Don't move.",
+    "UI_LXRF_need": "You need %1",
+    "UI_LXRF_have": "%1 of %2 %3",
+    "UI_LXRF_health": "health up to %1",
+    "UI_LXRF_nobody_standing": "Nobody is left standing to save you.",
+    "UI_LXRF_crawl_pad": "You can crawl with the left stick: %1 s",
+    "UI_LXRF_crawl_keys": "You can crawl with the movement keys: %1 s",
+    "UI_LXRF_needs_pad": "Reconnect your controller to come back.",
+    "UI_LXRF_give_up": "End the rescue?\\nYour friend can't save you after this."
+}

@@ -1,0 +1,6 @@
+{
+    "ContextMenu_ReviveFriend_Pulse": "Tomar el pulso",
+    "ContextMenu_ReviveFriend_Rescue": "Rescatar a %1",
+    "ContextMenu_ReviveFriend_Trust": "Dejar que %1 te rescate sin preguntar",
+    "ContextMenu_ReviveFriend_Untrust": "Que %1 vuelva a preguntar antes de rescatarte"
+}

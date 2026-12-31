@@ -1,0 +1,10 @@
+name=LX Revive Friend Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_GAMEPAD_ReviveFriend
+author=litoxperaloca
+description=[EN] Revive Friend for two players on one PC, with a controller each. The original only works while connected to a server; here its rules also run in a local game. Next to your friend, A revives with the best treatment you can afford and X lists all three with what they need. Whoever is down gets a panel on their own half, crawls with the left stick, and has to press Y to give up. They come back with their clothes, wounds, infection, skills, the weapon they dropped and the data other mods keep on the character. The clock stops while the game is paused. Nothing runs while nobody is down. Online it behaves like the original. Nothing of Revive Friend is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, you are told on screen. Must load AFTER it.
+description=<LINE>
+description=[ES] Revive Friend para dos jugadores en la misma PC, con un mando cada uno. El original solo funciona conectado a un servidor; acá sus reglas corren también en una partida local. Al lado de tu amigo, A lo revive con el mejor tratamiento que puedas y X muestra los tres con lo que piden. El que cayó tiene un cartel en su mitad, gatea con el stick izquierdo y para rendirse tiene que apretar Y. Vuelve con su ropa, heridas, infección, habilidades, el arma que soltó y los datos que otros mods guardan en el personaje. El reloj se detiene en pausa. Sin nadie caído no trabaja. Conectado a un servidor se comporta como el original. No se redistribuye nada de Revive Friend: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, se avisa en pantalla. Debe cargar DESPUÉS.
+modversion=0.1.0
+versionMin=42.23
+require=\ReviveFriend
+loadModAfter=\ReviveFriend
