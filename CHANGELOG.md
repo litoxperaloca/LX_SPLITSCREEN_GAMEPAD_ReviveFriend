@@ -1,5 +1,11 @@
 # Cambios
 
+## 0.1.1 (2026-12-31)
+
+### Arreglos
+
+- Siete opciones de sandbox en español tenían un `%` sin escapar y dejaban avisos `ERROR: Formatting` en `console.txt`. En pantalla se ven igual que antes.
+
 ## 0.1.0 (2026-12-30)
 
 Primera versión, para Revive Friend 1.2.8 y el juego 42.23. Probada solo fuera del juego.
