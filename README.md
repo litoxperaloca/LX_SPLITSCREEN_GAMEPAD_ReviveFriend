@@ -1,66 +1,149 @@
-# LX Revive Friend Split-Screen + Gamepad [B42]
+<p align="center"><a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/portada.en.jpg" alt="Revive Friend Split. One button to get your friend back up." width="100%"></a></p>
 
-![LX Revive Friend Split-Screen + Gamepad](42/poster.png)
+<p align="center">
+  <a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend/archive/refs/heads/main.zip"><img src=".github/img/b-zip.en.svg" alt="Download ZIP"></a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332"><img src=".github/img/b-orig.en.svg" alt="Original mod"></a>
+  <a href="#mods"><img src=".github/img/b-todos.en.svg" alt="All LX mods"></a>
+</p>
 
-`Project Zomboid B42.23+` · `v0.1.0` · `CC0`
+<div align="center">
 
-[English](#english) · [Español](#español)
+**English** · [Español](README.es.md) · [Русский](README.ru.md)
 
-## English
+`Project Zomboid B42.23+` · `v0.1.0` · `CC0` · [What's new](CHANGELOG.md)
 
-[Revive Friend](https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332) for two players on one PC, with a controller each. It needs that mod enabled and must load after it. The original only works while connected to a server; here its rules also run in a local game.
+</div>
+
+# LX Revive Friend Split-Screen + Gamepad
+
+[Revive Friend](https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332) only works while connected to a server. Here its rules also run in a local game: either of you can go down and either of you can save the other.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">The original needs a server. Here it works in a local game.</td>
+    <td width="33%" valign="top">Whoever is down crawls with the left stick and sees the time left.</td>
+    <td width="33%" valign="top">They come back with their clothes, wounds and the weapon they dropped.</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> **Early version.** Tested only outside the game so far, with its own Lua engine, two simulated controllers and stand-in characters. It still needs a real game: the real respawn, the crawling model and the other mods you have on.
+
+<h3><img src=".github/img/t-hace.en.svg" alt="What it does" width="100%"></h3>
+
+- **One button to revive.** Next to your friend, A uses the best treatment you can afford. X lists all three, with what each one needs written in the option.
+- **A panel for each player.** Time left, who is treating you and whether you can crawl, always inside your own half of the screen.
+- **Crawl with the left stick.** Movement keys work too for a keyboard player.
+- **No accidental goodbye.** Giving up asks first and is confirmed with Y.
+- **You come back as you were.** Clothes, wounds, infection, skills, the weapon you dropped and the data other mods keep on the character.
+- **The clock respects you.** It stops while the game is paused.
+- **Light.** Nothing runs while nobody is down.
+- **Nothing of Revive Friend's code is redistributed.** Its files are read from your installed copy, patched in memory and run from there. If an update changes a snippet, that patch is skipped and you are told on screen when the game starts.
+
+### What changes in split-screen
+
+- No permission or trust needed: you are on the same couch. The pulse is taken by itself at the start.
+- The clock is the game’s own: it stops while paused and speeds up with the game.
+- Playing alone it does nothing: death is the usual one.
+
+<h3><img src=".github/img/t-mando.en.svg" alt="On the gamepad" width="100%"></h3>
 
 | Who | What to do |
 |---|---|
-| The rescuer, next to the body | A: revive with the best treatment available. X: choose between the three. Moving interrupts it. |
-| Whoever is down | Left stick: crawl, when the panel says so. A and then Y: give up and create another character. |
+| The rescuer, next to the body | <kbd>A</kbd>: revive with the best treatment available. <kbd>X</kbd>: choose between the three, with what each one needs. Moving interrupts it. |
+| Whoever is down | Left stick: crawl, when the panel says so. <kbd>A</kbd> and then <kbd>Y</kbd>: give up and create another character. |
 
-With keyboard and mouse, right-click the body to revive and use the movement keys to crawl. You need two ripped sheets, two bandages or two sterilized bandages (First Aid 2). Amounts, times and health are Revive Friend's sandbox options.
+With keyboard and mouse, right-click the body to revive and use the movement keys to crawl. You need two ripped sheets, two bandages or two sterilized bandages (First Aid 2).
 
-The code of the original is not redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, you are told on screen when the game starts. So far it was only tested outside the game, with its own Lua engine and two simulated controllers.
+<h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
 
-## Español
+**Needs:** [Revive Friend](https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332).
 
-[Revive Friend](https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332) para dos jugadores en la misma PC, con un mando cada uno. Necesita ese mod activo y va después de él. No se redistribuye nada del original: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, se avisa en pantalla al empezar la partida.
+1. **Get the ZIP.** It is not on Steam yet: [download it here](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend/archive/refs/heads/main.zip), unzip it and copy the folder to your mods, as explained below. On Steam, subscribe to [Revive Friend](https://steamcommunity.com/sharedfiles/filedetails/?id=3862207332).
+2. **Put LX below.** Under **Mods** in the main menu, enable them all and keep this one after Revive Friend. `mod.info` already declares it. Enabling it once covers every player. Saves keep their own list: change it there too.
 
-### Con mando
+<details>
+<summary><b>Installing by hand</b></summary>
 
-| Quién | Qué hacer |
-|---|---|
-| El que rescata, al lado del cuerpo | A: revivir con el mejor tratamiento que pueda. X: elegir entre los tres, con lo que pide cada uno. Moverse lo corta. |
-| El que cayó | Stick izquierdo: gatear, cuando el cartel lo dice. A y después Y: rendirse y crear otro personaje. |
+1. Download [the ZIP](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend/archive/refs/heads/main.zip) and unzip it.
+2. Rename the folder `LX_SPLITSCREEN_GAMEPAD_ReviveFriend-main` to `LX_SPLITSCREEN_GAMEPAD_ReviveFriend` and copy it into your mods folder:
+   - Windows: `C:\Users\<you>\Zomboid\mods\`
+   - Linux: `~/Zomboid/mods/`
+   - macOS: `~/Library/Application Support/Zomboid/mods/`
+3. The result must be `...\Zomboid\mods\LX_SPLITSCREEN_GAMEPAD_ReviveFriend\42\mod.info`. Start the game, open **Mods** and enable it.
 
-Con teclado y mouse: clic derecho en el cuerpo para revivir, y las teclas de moverse para gatear.
+</details>
 
-Hacen falta dos trapos, dos vendas o dos vendas esterilizadas (estas con primeros auxilios 2). Las cantidades, los tiempos y la vida con la que vuelve son las opciones de Revive Friend al crear la partida.
+<h3><img src=".github/img/t-opciones.en.svg" alt="Options" width="100%"></h3>
 
-### Qué cambia en pantalla partida
+Amounts, times and the health you come back with are Revive Friend’s sandbox options.
 
-- No se pide permiso ni confianza: están en el mismo sillón. El pulso se toma solo al empezar.
-- El reloj es el del juego: en pausa no corre y al acelerar se acelera.
-- Jugando solo no hace nada: la muerte es la de siempre.
+### Known limits
 
-### Cómo está hecho
+- Connected to a server it behaves like the original, which only handles player 1 of each PC.
+- If whoever is down crawled more than three tiles, what they were holding stays where they fell.
+- If you save and quit with someone down, that rescue is lost.
 
-- `RF_*.lua` y `ReviveFriend.lua`: parches de texto sobre los archivos del original. Los genera `_claude_work/scripts/gen_revivefriend_split.py`; no se editan a mano.
-- `LXRF_Core.lua`: lo que las reglas le pedían al servidor (quiénes están, avisar, la hora) y cuándo se trabaja.
-- `LXRF_Patient.lua`: el que cayó. `LXRF_Rescuer.lua`: el que rescata. `LXRF_Body.lua`: el modelo mientras gatea. `LXRF_Screen.lua`: el cartel de cada mitad.
-- `LXRF_Patch.lua`, `LXRF_Notice.lua`, `LXRF_Target.lua` y `Translate/*/UI.json` también son generados (los textos salen de `textos.json`). El resto de `Translate/ES` y `AR` es la traducción de Revive Friend.
+<a name="mods"></a>
 
-Los parches indispensables de cada archivo son un grupo: si uno no encaja, en pantalla partida no se rescata, en lugar de rescatar a medias.
+<h3><img src=".github/img/t-suite.en.svg" alt="More mods for two" width="100%"></h3>
 
-### Probar
+**Mods ask for “the player”. Player 1 always answers.** Split-screen is the mode that carries the most bugs in stable B42, and the mods worth playing with are built for singleplayer or online. On a gamepad it is worse: the new aiming will not even let you shoot a zombie on the ground. The LX mods close that gap. Each one stands alone: install only what you need.
 
-Desde `_claude_work`:
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Hit the one crawling at your feet again." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Bandits finally know there are two of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Two go in. Two come out." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPCs see both of you. And act on it." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. The one to install first." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Player 2 gets to fly too." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/m-joyride.jpg" alt="Joyride Split. One drives. The other shoots from the roof." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Build without opening the giant window." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Shotgun, machete and backpack from minute one." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE"><img src=".github/img/m-skills-boost.jpg" alt="Skills Boost. Start fighting, not grinding." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Amy cooks for both of you." width="15%"></a>
+<img src=".github/img/m-revive-friend-aca.jpg" alt="Revive Friend Split. One button to get your friend back up." width="15%">
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/m-yo-te-llevo.jpg" alt="Yo Te Llevo Split. Leg wound? Get on my shoulder." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/m-last-hospital.jpg" alt="Last Hospital Split. One story, told to both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Your son finally sees both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. The map keeps filling up as you travel." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Go down together. One mask each." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. A car shows up and the screen doesn’t freeze." width="15%"></a>
+</p>
 
-    python scripts/gen_revivefriend_split.py
-    bash scripts/test_revivefriend_split.sh
+<details>
+<summary><b>What each one does</b></summary>
 
-La segunda corre también el original sin parches y verifica que cada error se reproduzca.
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Hit the one crawling at your feet again.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Bandits finally know there are two of you.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Two go in. Two come out.
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPCs see both of you. And act on it.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). The one to install first.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Player 2 gets to fly too.
+- [LX Joyride Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE). One drives. The other shoots from the roof.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Build without opening the giant window.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Shotgun, machete and backpack from minute one.
+- [LX Split-Screen Skills Boost](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE). Start fighting, not grinding.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Amy cooks for both of you.
+- [LX Yo Te Llevo Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo). Leg wound? Get on my shoulder.
+- [LX Last Hospital Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL). One story, told to both of you.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Your son finally sees both of you.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). The map keeps filling up as you travel.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Go down together. One mask each.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). A car shows up and the screen doesn’t freeze.
 
-### Límites
+</details>
 
-- Probado solo fuera del juego, con su motor de Lua, dos mandos simulados y personajes de mentira. Falta verlo en partida: el respawn real, el modelo gateando y los demás mods activos.
-- Conectado a un servidor se comporta como el original, que solo contempla al jugador 1 de cada PC.
-- Si el que cayó gateó más de tres casillas, lo que tenía en las manos queda donde cayó.
-- Si se guarda y se sale con alguien caído, ese rescate se pierde.
+Found a bug? [Tell me here](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend/issues) and attach the end of your `console.txt` file.
+
+If these mods made your co-op run work, you can buy me a coffee.
+
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.en.svg" alt="Buy me a coffee"></a>
+
+### License
+
+**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE).
+
+How it is built, for anyone reading the code: [in Spanish](README.es.md).
+
+<p align="center"><sub>Mods made by <a href="https://github.com/litoxperaloca">litoxperaloca</a>, not affiliated with The Indie Stone. Project Zomboid is theirs, and each original mod belongs to its author.</sub></p>
